@@ -14,4 +14,5 @@ Parametrische Modellierung einer Stahlbetonkonstruktion mit Rhino und Grasshoppe
 IFC-Modelle
 
 -IFC-Ausgangsmodell
+
 -Bearbeitetes IFC-Modell (wird im Zuge der Übung ergänzt)
